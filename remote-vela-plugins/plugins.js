@@ -7,7 +7,7 @@
 // - existingDocPath: (optional) the path to an existing document in the docs directory that should embed remote content to replace the first occurence of %REMOTE_CONTENT%
 //                    if not provided, the document will just be fetched, processed and moved as-is.
 // - stringTransformations: (optional) an object containing key-value pairs of strings to find and replace in the remote content
-// - internal: a boolean indicating whether the repository is internal or not (defaults to false)
+// All source repositories must be public.
 
 const remoteVelaPlugins = [
     {

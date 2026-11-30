@@ -71,6 +71,13 @@ const config = {
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
     ({
       image: 'img/vela.svg',
+      announcementBar: {
+        id: 'vela-project-archived',
+        content: 'The Vela project is archived and no longer developed or maintained by Target. The documentation site will remain available as a historical reference.',
+        backgroundColor: '#fff3cd',
+        textColor: '#332701',
+        isCloseable: false,
+      },
       navbar: {
         title: 'Vela',
         logo: {

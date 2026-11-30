@@ -9,13 +9,7 @@ $ nvm use
 $ pnpm install
 ```
 
-#### Environment Setup
-
-| Env Var | Value | Required |
-| ------- | ----- | -------- |
-| `GITHUB_PAT` | GitHub personal access token containing `read` permissions on all repositories within the `remote-vela-plugins/plugins.js` list that do not set the `internal` field | yes |
-| `GHE_PAT` | GitHub Enterprise personal access token containing `read` permissions on all repositories within the `remote-vela-plugins/plugins.js` list that do set the `internal` field | no, today all plugins are fetched from GitHub.com |
-| `GHE_API_URL` | base URL for the internal GitHub Enterprise API for fetching `internal` repository docs | no, today all plugins are fetched from GitHub.com |
+Plugin documentation is downloaded from public GitHub repositories during local development and builds. No GitHub token is required.
 
 ### Local Development
 
@@ -35,8 +29,4 @@ This command generates static content into the `build` directory and can be serv
 
 ### Deployment
 
-The site is built and deployed using GitHub Actions.
-
-| Secret | Value |
-| ------- | ----- |
-| `DOCUSAURUS_GITHUB_PAT` | GitHub personal access token containing `read` permissions on all repositories within the `remote-vela-plugins/plugins.js` list that are fetched via remote source. |
+The site is built and deployed to GitHub Pages using GitHub Actions.
