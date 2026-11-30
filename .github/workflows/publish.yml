@@ -11,8 +11,7 @@ concurrency:
 
 jobs:
   build:
-    uses: go-vela/docs/.github/workflows/build.yml@3fd29018350321342f028b7349c12f48a719da4a
-    secrets: inherit
+    uses: ./.github/workflows/build.yml
 
   publish:
     needs: build
